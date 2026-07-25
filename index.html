@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no" />
+  <title>Oi ❤️</title>
+  <meta name="description" content="Um pequeno convite, feito com carinho." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><text y=%2224%22 font-size=%2224%22>❤️</text></svg>" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <button id="btn-music" class="music-btn" aria-label="Tocar nossa música" type="button">
+    🎵 Tocar nossa música
+  </button>
+  <audio id="bg-music" src="assets/music/song.mp3" loop preload="none"></audio>
+
+  <main id="app">
+
+    <!-- Tela 1: Intro -->
+    <section id="screen-intro" class="screen is-active" aria-hidden="false">
+      <div class="screen-content">
+        <h1 class="title">Oi, Leticia <span class="heart">❤️</span></h1>
+        <button id="btn-start" class="btn btn-primary" type="button">Clique aqui</button>
+      </div>
+    </section>
+
+    <!-- Tela 2: Mensagem (efeito máquina de escrever) -->
+    <section id="screen-message" class="screen" aria-hidden="true">
+      <div class="screen-content">
+        <p id="typewriter-text" class="typewriter-text"></p>
+        <p class="hint">toque para acelerar</p>
+      </div>
+    </section>
+
+    <!-- Tela 3: Pergunta -->
+    <section id="screen-question" class="screen" aria-hidden="true">
+      <div class="screen-content">
+        <h2 class="question">Você aceita namorar comigo?</h2>
+        <div class="buttons">
+          <button id="btn-yes" class="btn btn-primary" type="button">Sim ❤️</button>
+          <button id="btn-no" class="btn btn-secondary" type="button">Não 😔</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tela 4: Sucesso -->
+    <section id="screen-success" class="screen" aria-hidden="true">
+      <div id="fx-layer" class="fx-layer" aria-hidden="true"></div>
+      <div class="screen-content">
+        <h2 class="success-title">Eu sabia que você ia dizer sim <span class="heart">❤️</span></h2>
+        <p class="success-subtitle">Mal posso esperar pro nosso primeiro encontro de namorados </p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
